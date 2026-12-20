@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>  
+
+<main class="stage">
+  <div class="scene" id="scene">
+    <img class="base" src="img/mesa.jpg" alt="">
+  </div>
+  <div class="vignette"></div>
+  <div class="overlay"></div>
+
+  <!-- NAV (aparece al final) -->
+  <nav class="nav">
+    <a href="#inicio" class="logo">MAJ <span>Servicio para eventos</span></a>
+    <button class="burger" id="burger" aria-label="Menú"><i class="fa-solid fa-bars"></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nos presentamos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#clientes">Clientes</a></li>
+      <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO: al inicio sin botones, al final con botones -->
+  <section class="hero" id="inicio">
+    <p class="hero-item kicker">Servicios gastronómicos para eventos</p>
+    <h2 class="hero-item hero-title">Servicios para eventos</h2>
+    <p class="hero-item hero-text">Banquetes, catering y servicio de mesa con el nivel que tu evento merece. Cuidamos cada detalle para que vos solo disfrutes.</p>
+    <div class="hero-item hero-btns">
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola%20MAJ%2C%20quiero%20un%20presupuesto" target="_blank" class="btn btn-main">Pedir presupuesto</a>
+      <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+    </div>
+  </section>
+
+  <!-- FLECHA con texto -->
+  <button class="flecha" id="flecha" aria-label="Conócenos">
+    <span class="flecha-txt">Conócenos</span>
+    <span class="flecha-ico"><i class="fa-solid fa-chevron-down"></i></span>
+  </button>
+
+
+  
+</main>
+
+<section class="nosotros" id="nosotros">
+
+  <!-- Bloque 1: Quiénes somos -->
+  <div class="container-sobre-nosotros">
+    <article>
+      <h2>Quiénes somos</h2>
+      <p class="somos">
+        Somos MAJ Asociados, un equipo especializado en servicios gastronómicos para eventos.
+        Nos encargamos de que cada celebración tenga una propuesta de mesa a la altura:
+        desde la elección del menú hasta el último brindis.
+      </p>
+      <p class="somos">
+        Trabajamos con una idea simple: los detalles hacen la diferencia. Por eso cuidamos
+        la calidad de los platos, la presentación y la atención de cada invitado, para que
+        vos puedas disfrutar tu evento sin preocuparte por nada.
+      </p>
+    </article>
+
+    <figure>
+      <img class="img-nosotros" src="./img/pexels-michael-koneckiy-461417719-33934080.jpg" alt="Equipo de MAJ Asociados sirviendo un evento">
+    </figure>
+  </div>
+
+  <!-- Bloque 2: Qué hacemos -->
+  <div class="container-sobre-nosotros">
+    <figure>
+      <img class="img-nosotros" src="./img/istockphoto-2215930957-1024x1024 (1).jpg" alt="Mesa de banquete preparada por MAJ Asociados">
+    </figure>
+
+    <article> 
+
+      <h2>Nuestro equipo</h2>
+      <p>
+        Acompañamos cada evento desde la primera consulta: casamientos, cumpleaños de 15,
+        fiestas empresariales, cenas de gala y reuniones privadas. Armamos el menú, la
+        mesa y el servicio según el estilo y el presupuesto de cada cliente.
+      </p>
+      <p>
+        Nuestro personal de salón, cocina y ambientación trabaja coordinado para que todo
+        salga a tiempo y con el nivel que tu evento merece. Contanos qué querés celebrar
+        y nosotros nos ocupamos del resto.
+      </p>
+    </article>
+  </div>
+
+</section>
+
+
+<section class="servicios" id="servicios">
+
+  <header class="servicios-head">
+    <p class="servicios-kicker">Lo que hacemos</p>
+    <h2 class="titulo-servicios">Servicios</h2>
+    <p class="servicios-sub">Todo lo que tu evento necesita, resuelto por un solo equipo.</p>
+  </header>
+
+  <div class="container-services">
+
+    <article class="contenedor-servicios asadores">
+      <span class="num">01</span>
+      <figure><img class="img-servicios" src="./img/asadores.jpg" alt="Asadores profesionales en un evento" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio Profesional de Asadores</h3>
+        <p>Contamos con asadores capacitados para brindar un servicio de calidad en todo tipo de eventos. Nos encargamos de la preparación y cocción de carnes, garantizando una excelente atención y una experiencia gastronómica a la altura de cada ocasión.</p>
+      </div>
+    </article>
+
+    <article class="contenedor-servicios moza">
+      <span class="num">02</span>
+      <figure><img class="img-servicios" src="./img/mozaaa.jpg" alt="Mozas sirviendo en un evento" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio de Mozos y Camareras</h3>
+        <p>Brindamos personal de salón capacitado para garantizar una atención cordial, eficiente y profesional. Nuestro equipo se encarga de la recepción de invitados, servicio de mesas y asistencia durante todo el evento.</p>
+      </div>
+    </article>
+
+    <article class="contenedor-servicios cocinero">
+      <span class="num">03</span>
+      <figure><img class="img-servicios" src="./img/cocinero.jpg" alt="Cocinero profesional" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio de Personal Gastronómico</h3>
+        <p>Disponemos de cocineros profesionales con experiencia en la elaboración de diferentes propuestas gastronómicas. Ofrecemos personal preparado para trabajar en eventos sociales, empresariales y celebraciones de todo tipo.</p>
+      </div>
+    </article>
+
+    <article class="contenedor-servicios dj">
+      <span class="num">04</span>
+      <figure><img class="img-servicios" src="./img/dj.jpg" alt="DJ musicalizando un evento" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio de Musicalización y DJ</h3>
+        <p>Contamos con DJ especializados en musicalización de eventos, adaptando la selección musical a cada ocasión y al estilo de los invitados. Creamos ambientes únicos para acompañar cada momento de la celebración.</p>
+      </div>
+    </article>
+
+    <article class="contenedor-servicios fotografo">
+      <span class="num">05</span>
+      <figure><img class="img-servicios" src="./img/fotografo.jpg" alt="Fotógrafo profesional en un evento" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio de Fotografía Profesional</h3>
+        <p>Ofrecemos profesionales de fotografía preparados para capturar los momentos más importantes de cada evento. Trabajamos con compromiso y dedicación para conservar recuerdos únicos de cada celebración.</p>
+      </div>
+    </article>
+
+    <article class="contenedor-servicios promotoras">
+      <span class="num">06</span>
+      <figure><img class="img-servicios" src="./img/promotoras.jpg" alt="Promotoras y personal de atención" loading="lazy"></figure>
+      <div class="contenedor-info-servicios">
+        <h3>Servicio de Promotoras y Personal de Atención</h3>
+        <p>Disponemos de promotoras capacitadas para representar marcas, brindar información, recibir invitados y asistir en acciones promocionales. Personal con excelente presencia, comunicación y predisposición para eventos corporativos y sociales.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<section class="clientes" id="clientes">
+
+  <header class="clientes-head">
+    <p class="clientes-kicker">Experiencia que genera confianza</p>
+    <h2 class="titulo-clientes">Empresas y familias que nos eligen</h2>
+    <p class="clientes-sub">Brindamos soluciones profesionales de personal eventual para eventos sociales, corporativos y celebraciones privadas, garantizando atención, compromiso y calidad en cada servicio.</p>
+  </header>
+
+  <div class="clientes-grid">
+
+    <figure class="cl c1">
+      <img src="./img/casamiento-11.jpg" alt="Servicio de personal para casamientos" loading="lazy">
+      <figcaption><span class="cl-tag">Casamientos y celebraciones</span><strong class="cl-name">Eventos Familiares Exclusivos</strong></figcaption>
+    </figure>
+
+    <figure class="cl c2">
+      <img src="./img/coca-cola.jpg" alt="Personal para eventos corporativos" loading="lazy">
+      <figcaption><span class="cl-tag">Eventos corporativos</span><strong class="cl-name">Jornadas Empresariales</strong></figcaption>
+    </figure>
+
+    <figure class="cl c3">
+      <img src="./img/cumple-15.jpg" alt="Servicio de personal para fiestas de quince años" loading="lazy">
+      <figcaption><span class="cl-tag">Fiestas de quince años</span><strong class="cl-name">Celebraciones Especiales</strong></figcaption>
+    </figure>
+
+    <figure class="cl c4">
+      <img src="./img/Cena-de-gala-FITUR-un-evento-inolvidable-en-la-Galeria-de-Cristal-1.webp" alt="Servicio de personal para cenas de gala" loading="lazy">
+      <figcaption><span class="cl-tag">Cenas de gala</span><strong class="cl-name">Encuentros Institucionales</strong></figcaption>
+    </figure>
+
+    <figure class="cl c5">
+      <img src="./img/cumple-22.jpeg" alt="Personal para celebraciones privadas" loading="lazy">
+      <figcaption><span class="cl-tag">Cumpleaños y aniversarios</span><strong class="cl-name">Eventos Sociales Privados</strong></figcaption>
+    </figure>
+
+    <figure class="cl c6">
+      <img src="./img/reuinon11.png" alt="Servicio de personal para reuniones privadas" loading="lazy">
+      <figcaption><span class="cl-tag">Reuniones privadas</span><strong class="cl-name">Recepciones y Encuentros</strong></figcaption>
+    </figure>
+
+    <figure class="cl c7">
+      <img src="./img/fiesta fin de año.png" alt="Personal para fiestas de fin de año" loading="lazy">
+      <figcaption><span class="cl-tag">Fiestas de fin de año</span><strong class="cl-name">Celebraciones Empresariales</strong></figcaption>
+    </figure>
+
+  </div>
+
+  <!-- Empresas y organizaciones de referencia -->
+  <div class="marquee" aria-label="Sectores y organizaciones de referencia">
+    <div class="marquee-track">
+      <span>Corporaciones Empresariales</span>
+      <span>Centros de Convenciones</span>
+      <span>Organizadores de Eventos</span>
+      <span>Salones de Recepciones</span>
+      <span>Instituciones Privadas</span>
+      <span>Empresas Comerciales</span>
+    </div>
+  </div>
+
+  <div class="clientes-cta">
+    <h3>Tu próximo evento merece un equipo profesional</h3>
+    <p>Contamos con personal capacitado para acompañar cada ocasión. Solicitanos una propuesta personalizada y encontrá la solución ideal para tu evento.</p>
+    <a href="https://wa.me/549XXXXXXXXXX?text=Hola%20MAJ%2C%20quiero%20presupuesto%20para%20mi%20evento" target="_blank" class="btn btn-main">Solicitar presupuesto</a>
+  </div>
+
+</section>
+
+<footer class="footer" id="contacto">
+
+  <!-- Llamarada blanca -->
+  <div class="llama" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="footer-top">
+    <p class="footer-kicker">Hagamos tu evento inolvidable</p>
+    <h2 class="footer-big">MAJ</h2>
+    <p class="footer-big-sub">Servicios para eventos</p>
+  </div>
+
+  <div class="footer-grid">
+
+    <div class="f-col f-brand">
+      <h3 class="f-logo">MAJ <span>Asociados</span></h3>
+      <p>Servicios gastronómicos para eventos. Cuidamos cada detalle para que vos solo disfrutes.</p>
+      <ul class="f-social">
+        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+        <li><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></li>
+        <li><a href="https://wa.me/549XXXXXXXXXX" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Navegación</h4>
+      <ul class="f-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nos presentamos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Servicios</h4>
+      <ul class="f-links">
+        <li><a href="#servicios">Asadores</a></li>
+        <li><a href="#servicios">Mozos y camareras</a></li>
+        <li><a href="#servicios">Personal gastronómico</a></li>
+        <li><a href="#servicios">DJ y musicalización</a></li>
+        <li><a href="#servicios">Fotografía</a></li>
+        <li><a href="#servicios">Promotoras</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Contacto</h4>
+      <ul class="f-contact">
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+549XXXXXXXXXX">+54 9 15645754</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@tudominio.com">info@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot"></i><span>Buenos Aires, Argentina</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Lun a Dom · 9 a 21 hs</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MAJ Asociados. Todos los derechos reservados.</p>
+    <a href="#inicio" class="f-up" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+
+</footer>
+
+
+
+<!-- WhatsApp flotante (fuera del main) -->
+<a class="wsp" href="https://wa.me/549XXXXXXXXXX?text=Hola%20MAJ%2C%20quiero%20consultar" target="_blank" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+ 
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
